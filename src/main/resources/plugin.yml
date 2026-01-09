@@ -1,0 +1,5 @@
+name: LPDisplay
+version: '1.0.0'
+main: hu.rafxor.lpdisplay.LPDisplay
+api-version: '1.21'
+depend: [LuckPerms]
